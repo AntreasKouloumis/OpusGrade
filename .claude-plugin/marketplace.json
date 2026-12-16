@@ -1,0 +1,26 @@
+{
+  "name": "opusgrade",
+  "description": "AI plugins and Unity packages for the builder: capture a studio's house style, keep projects on it, and carry one everyday toolkit into every project.",
+  "owner": {
+    "name": "Antreas Kouloumis"
+  },
+  "plugins": [
+    {
+      "name": "masonmark",
+      "source": {
+        "source": "github",
+        "repo": "AntreasKouloumis/MasonMark"
+      },
+      "description": "Captures a studio's Unity house style as a blueprint (folders, assemblies, namespaces, naming, code rules), scaffolds new projects from it and flags drift. Part of OpusGrade.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/AntreasKouloumis/MasonMark",
+      "keywords": [
+        "unity",
+        "house style",
+        "conventions",
+        "project structure",
+        "opusgrade"
+      ]
+    }
+  ]
+}
