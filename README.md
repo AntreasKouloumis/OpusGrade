@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" width="96" alt="OpusGrade"></p>
+
 # OpusGrade
 
 **Built to survive the team.**
@@ -30,7 +32,7 @@ For other agents, install the skill with `npx skills add AntreasKouloumis/MasonM
 |---|---|---|---|
 | MasonMark | Yes | Unity Editor package, 15 tests | 0.3.0: blueprint, drift checks in the Editor and CI; scaffolding in the next release |
 | DailyCarry | No | Unity package, Runtime and Editor | 2.1.0, with the Echo logger; used across my own projects |
-| LaunchWick | No | Windows app | 0.3.3 |
-| RibbonFeed | No | Windows app | 0.2.0 |
+| LaunchWick | No | Windows app | 0.3.4 |
+| RibbonFeed | No | Windows app | 0.2.1 |
 
 Made by [Antreas Kouloumis](https://www.antreaskouloumis.com).
