@@ -32,7 +32,7 @@ For other agents, install the skill with `npx skills add AntreasKouloumis/MasonM
 |---|---|---|---|
 | MasonMark | Yes | Unity Editor package, 15 tests | 0.3.0: blueprint, drift checks in the Editor and CI; scaffolding in the next release |
 | DailyCarry | No | Unity package, Runtime and Editor | 2.1.0, with the Echo logger; used across my own projects |
-| LaunchWick | No | Windows app | 0.3.12 |
+| LaunchWick | No | Windows app | 0.3.13 |
 | RibbonFeed | No | Windows app | 0.2.5 |
 
 Made by [Antreas Kouloumis](https://www.antreaskouloumis.com).
